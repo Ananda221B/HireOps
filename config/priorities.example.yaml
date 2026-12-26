@@ -1,0 +1,94 @@
+# Copy this file to config/priorities.yaml to set your own job tiers.
+# config/priorities.yaml is gitignored so your personal search preferences stay private.
+# You can also edit these directly inside the HireOps web dashboard.
+
+tiers:
+  high:
+    label: "Tier 1 - High Priority"
+    roles:
+      - slug: "backend_engineer"
+        seed_title: "Backend Software Engineer"
+        expanded_aliases:
+          - "Backend Developer"
+          - "Python Developer"
+          - "Junior Backend Engineer"
+          - "FastAPI Developer"
+          - "API Developer"
+          - "Node.js Developer"
+          - "Software Engineer"
+        exclude_keywords:
+          - "Senior"
+          - "Staff"
+          - "Principal"
+          - "Architect"
+      - slug: "ai_agent_engineer"
+        seed_title: "AI Engineer"
+        expanded_aliases:
+          - "Junior AI Engineer"
+          - "LLM Engineer"
+          - "AI Agent Engineer"
+          - "Applied AI Engineer"
+          - "ML Engineer"
+          - "Junior ML Engineer"
+        exclude_keywords:
+          - "Research Director"
+          - "PhD Required"
+
+  mid:
+    label: "Tier 2 - Mid Priority"
+    roles:
+      - slug: "fullstack_engineer"
+        seed_title: "Full-Stack Software Engineer"
+        expanded_aliases:
+          - "Full Stack Developer"
+          - "Junior Full Stack Developer"
+          - "React Developer"
+          - "TypeScript Developer"
+          - "Web Developer"
+        exclude_keywords:
+          - "WordPress"
+          - "Shopify"
+      - slug: "qa_automation_engineer"
+        seed_title: "QA Automation Engineer"
+        expanded_aliases:
+          - "SQA"
+          - "SQA Engineer"
+          - "Junior SQA"
+          - "QA Engineer"
+          - "SDET"
+          - "Test Automation Engineer"
+          - "Software Quality Assurance Engineer"
+        exclude_keywords:
+          - "Garments"
+          - "Textile"
+          - "Apparel"
+          - "RMG"
+          - "Pharma"
+          - "Pharmaceutical"
+          - "Food"
+          - "Factory"
+          - "Production QA"
+
+  low:
+    label: "Tier 3 - Low Priority"
+    roles:
+      - slug: "data_engineer"
+        seed_title: "Junior Data Engineer"
+        expanded_aliases:
+          - "Data Engineer"
+          - "Data Analyst"
+          - "Junior Data Analyst"
+          - "BI Analyst"
+          - "Analytics Engineer"
+        exclude_keywords:
+          - "Data Entry Operator"
+          - "Typist"
+
+deal_breakers:
+  max_experience_years: 3
+  preferred_locations:
+    - "Dhaka"
+    - "Remote"
+    - "Hybrid"
+  exclude_unpaid: true
+  company_blocklist: []

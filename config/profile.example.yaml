@@ -1,0 +1,40 @@
+# Copy this file to config/profile.yaml and replace with your own details.
+# config/profile.yaml is gitignored so your personal info stays on your machine.
+# Phone and street address stay local and are not sent to LLMs during CV tailoring.
+
+identity:
+  full_name: "Alex Rahman"
+  email: "alex.rahman@example.com"
+  phone: "+880-1700-000000"
+  location: "Dhaka, Bangladesh"
+  address: "House 12, Road 4, Banani, Dhaka"
+
+links:
+  linkedin: "https://linkedin.com/in/alex-rahman-demo"
+  github: "https://github.com/alexrahman-demo"
+  behance: ""
+  portfolio: "https://alexrahman.example.com"
+
+education:
+  university: "Example University of Science & Technology"
+  degree: "Bachelor of Science in Computer Science"
+  graduation_year: "2024"
+  cgpa: "3.45"
+
+current_status:
+  current_company: "Acme Cloud Systems"
+  current_title: "Junior Backend Developer"
+  years_of_experience: "1.5"
+  # Optional fields for Google Form pre-filling:
+  notice_period: ""
+  expected_salary_bdt: ""
+  current_salary_bdt: ""
+  preferred_work_mode: "Hybrid or Remote"
+  willing_to_relocate: "Dhaka / Remote"
+
+# Facts the AI is allowed to mention in the profile statement and interests.
+verified_background_facts:
+  - "B.Sc. in Computer Science from Example University of Science & Technology (2020-2024, CGPA 3.45)."
+  - "Junior Backend Developer at Acme Cloud Systems (2024-Present, Dhaka): Python and FastAPI services, PostgreSQL schema design, REST API testing, and LLM evaluation workflows."
+  - "Software Engineering Intern at Nova Labs (Jan 2024 - Jun 2024, Dhaka): built TypeScript UI components, Playwright end-to-end tests, and GitHub Actions CI checks."
+  - "Former Vice President of the University Programming Club; organized weekly coding sessions and a student hackathon."

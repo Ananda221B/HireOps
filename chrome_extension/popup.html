@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>HireOps Capture</title>
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        width: 310px;
+        margin: 0;
+        padding: 16px;
+        background: #070a0f;
+        color: #f4f4f5;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif;
+      }
+      .header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 12px;
+      }
+      .brand {
+        font-size: 13px;
+        font-weight: 600;
+        letter-spacing: -0.01em;
+      }
+      .pill {
+        font-family: ui-monospace, SFMono-Regular, monospace;
+        font-size: 10px;
+        padding: 3px 8px;
+        border-radius: 6px;
+        border: 1px solid rgba(255,255,255,0.1);
+        background: rgba(255,255,255,0.04);
+        color: #a1a1aa;
+      }
+      .pill.ok {
+        color: #34d399;
+        border-color: rgba(16,185,129,0.35);
+        background: rgba(16,185,129,0.12);
+      }
+      .pill.err {
+        color: #fca5a5;
+        border-color: rgba(239,68,68,0.35);
+        background: rgba(239,68,68,0.12);
+      }
+      .sub {
+        font-size: 11px;
+        color: #71717a;
+        margin: 0 0 14px 0;
+        line-height: 1.4;
+      }
+      button {
+        width: 100%;
+        padding: 10px 12px;
+        border-radius: 10px;
+        font-size: 12px;
+        font-weight: 600;
+        cursor: pointer;
+        border: 1px solid transparent;
+        transition: all 0.15s ease;
+        margin-bottom: 8px;
+      }
+      .btn-primary {
+        background: #059669;
+        color: #ffffff;
+      }
+      .btn-primary:hover { background: #10b981; }
+      .btn-secondary {
+        background: rgba(255,255,255,0.04);
+        border-color: rgba(255,255,255,0.1);
+        color: #e4e4e7;
+      }
+      .btn-secondary:hover { background: rgba(255,255,255,0.08); }
+      button:disabled { opacity: 0.45; cursor: not-allowed; }
+      .status {
+        margin-top: 8px;
+        padding: 10px;
+        border-radius: 10px;
+        font-size: 11px;
+        line-height: 1.45;
+        background: rgba(255,255,255,0.03);
+        border: 1px solid rgba(255,255,255,0.08);
+        color: #d4d4d8;
+        display: none;
+      }
+      .status.show { display: block; }
+      .status.ok { border-color: rgba(16,185,129,0.35); color: #a7f3d0; }
+      .status.err { border-color: rgba(239,68,68,0.35); color: #fecaca; }
+      .footer {
+        margin-top: 10px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 11px;
+      }
+      a { color: #34d399; text-decoration: none; }
+      a:hover { text-decoration: underline; }
+    </style>
+  </head>
+  <body>
+    <div class="header">
+      <span class="brand">HireOps · LinkedIn</span>
+      <span id="connPill" class="pill">Checking...</span>
+    </div>
+    <p class="sub">
+      Zero auto-scraping. Reads only what is currently visible on your LinkedIn Jobs / Saved page when you click below.
+    </p>
+    <button id="btnCurrent" class="btn-primary">Capture Open Job (Full JD)</button>
+    <button id="btnList" class="btn-secondary">Capture All Visible Jobs on Page</button>
+    <div id="statusBox" class="status"></div>
+    <div class="footer">
+      <span style="color:#52525b;font-family:monospace;font-size:10px;">127.0.0.1:8000</span>
+      <a href="http://127.0.0.1:8000" target="_blank" rel="noreferrer">Open Dashboard ↗</a>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>

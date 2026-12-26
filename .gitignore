@@ -1,0 +1,36 @@
+# Secrets & OAuth tokens
+.env
+credentials.json
+token.json
+
+# Personal user config & real CV templates (keep only *.example.* tracked)
+config/*.yaml
+!config/*.example.yaml
+templates/cv_base/master_template.tex
+templates/cv_reference/
+
+# Python virtual environment & caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Frontend dependencies & build output
+frontend/node_modules/
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+
+# Local database, archives, and shortcuts
+data/
+applications/
+cv_library/
+*.lnk
+
+# Temporary LaTeX build files
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz

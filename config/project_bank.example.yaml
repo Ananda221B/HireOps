@@ -1,0 +1,72 @@
+# Copy this file to config/project_bank.yaml and add your own projects.
+# During CV tailoring, the AI picks the 2 best project IDs from this list,
+# and HireOps inserts the exact LaTeX blocks below without rewriting them.
+
+projects:
+  - id: "distributed_task_queue"
+    title: "Async Task Queue Service"
+    tech_stack: ["Python", "FastAPI", "PostgreSQL", "Docker"]
+    tags: ["backend", "python", "api", "fastapi", "sql", "docker"]
+    url: "https://github.com/alexrahman-demo/async-task-queue"
+    summary: "Lightweight Python and FastAPI background job queue with retry logic, dead-letter tracking, and a PostgreSQL store."
+    latex_block: |
+      \customProject
+          {\textbf{\href{https://github.com/alexrahman-demo/async-task-queue}
+          {\underline{Async Task Queue Service}}} $|$
+          \emph{Python, FastAPI, PostgreSQL, Docker}}
+          {2024}
+          \customItemListStart
+            \customItem{Built a background worker service in Python and FastAPI with retry backoff, dead-letter handling, and a PostgreSQL job store.}
+          \customItemListEnd
+          \vspace{-13pt}
+
+  - id: "rag_eval_harness"
+    title: "LLM Grounding & Eval Harness"
+    tech_stack: ["Python", "Pydantic", "SQLite", "REST APIs"]
+    tags: ["ai", "llm", "agent", "backend", "python", "testing"]
+    url: "https://github.com/alexrahman-demo/llm-eval-harness"
+    summary: "Evaluation runner that checks structured LLM outputs against schema rules, citation accuracy, and token budgets."
+    latex_block: |
+      \customProject
+          {\textbf{\href{https://github.com/alexrahman-demo/llm-eval-harness}
+          {\underline{LLM Grounding \& Eval Harness}}} $|$
+          \emph{Python, Pydantic, SQLite}}
+          {2025}
+          \customItemListStart
+            \customItem{Created a test harness to validate structured LLM JSON responses against schema constraints, grounding checks, and daily call limits.}
+          \customItemListEnd
+          \vspace{-13pt}
+
+  - id: "e2e_test_runner"
+    title: "Browser E2E Test Suite"
+    tech_stack: ["TypeScript", "Playwright", "Node.js"]
+    tags: ["qa", "sqa", "automation", "playwright", "typescript", "fullstack"]
+    url: "https://github.com/alexrahman-demo/browser-e2e-suite"
+    summary: "Playwright end-to-end test suite covering login, checkout, and API contract checks in CI."
+    latex_block: |
+      \customProject
+          {\textbf{\href{https://github.com/alexrahman-demo/browser-e2e-suite}
+          {\underline{Browser E2E Test Suite}}} $|$
+          \emph{TypeScript, Playwright, Node.js}}
+          {2024}
+          \customItemListStart
+            \customItem{Wrote an automated Playwright test suite in TypeScript covering core user journeys and API regression checks in GitHub Actions.}
+          \customItemListEnd
+          \vspace{-13pt}
+
+  - id: "realtime_analytics_etl"
+    title: "Public API ETL Pipeline"
+    tech_stack: ["Python", "SQL", "Pandas"]
+    tags: ["data", "etl", "sql", "python", "analytics"]
+    url: "https://github.com/alexrahman-demo/api-etl-pipeline"
+    summary: "Scheduled Python pipeline that pulls public API metrics, validates records, and loads them into a relational warehouse."
+    latex_block: |
+      \customProject
+          {\textbf{\href{https://github.com/alexrahman-demo/api-etl-pipeline}
+          {\underline{Public API ETL Pipeline}}} $|$
+          \emph{Python, SQL, Pandas}}
+          {2023}
+          \customItemListStart
+            \customItem{Developed a scheduled Python ETL script to fetch public API data, clean malformed rows, and load normalized tables into SQL.}
+          \customItemListEnd
+          \vspace{-13pt}

@@ -1,0 +1,59 @@
+# Copy this file to config/skill_whitelist.yaml and list only skills you actually have.
+# HireOps rejects any skill suggested by an LLM that is not on this list.
+
+approved_skills:
+  # Languages
+  - "Python"
+  - "SQL"
+  - "JavaScript"
+  - "TypeScript"
+  - "HTML"
+  - "CSS"
+
+  # Backend & Web
+  - "FastAPI"
+  - "Node.js"
+  - "React"
+  - "REST APIs"
+  - "PostgreSQL"
+  - "SQLite"
+  - "Pydantic"
+  - "Docker"
+
+  # Testing & QA
+  - "Playwright"
+  - "Pytest"
+  - "Postman"
+  - "API Testing"
+  - "Test Automation"
+  - "Regression Testing"
+  - "Manual Testing"
+
+  # Data & AI
+  - "Pandas"
+  - "NumPy"
+  - "Data Analysis"
+  - "Data Validation"
+  - "ETL Pipelines"
+  - "LLM Integration"
+  - "Prompt Evaluation"
+
+  # Tools & Workflow
+  - "Git"
+  - "GitHub"
+  - "GitHub Actions"
+  - "CI/CD"
+  - "JIRA"
+  - "Linux"
+
+# Common shorthand names mapped to their canonical spelling above
+aliases:
+  "js": "JavaScript"
+  "ts": "TypeScript"
+  "nodejs": "Node.js"
+  "node": "Node.js"
+  "postgres": "PostgreSQL"
+  "rest": "REST APIs"
+  "rest api": "REST APIs"
+  "etl": "ETL Pipelines"
+  "github ci": "GitHub Actions"
